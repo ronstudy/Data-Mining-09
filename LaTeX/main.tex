@@ -101,7 +101,7 @@ Mục tiêu của đồ án là xây dựng một quy trình khai phá dữ li�
 \bottomrule
 \endlastfoot
 
-\multicolumn{3}{@{}l@{}}{\textbf{1. Trương Chí Long (MSSV: 3123410198) -- Phụ trách 10/16 tasks (62,5\%)}} \\
+\multicolumn{3}{@{}l@{}}{\textbf{1. Trương Chí Long (MSSV: 3123410198) -- Phụ trách 8/16 tasks (50\%)}} \\
 \midrule
 Sprint 1: Chuẩn bị, nạp \& tiền xử lý & \texttt{T1} & Khởi tạo khung dự án, tích hợp tệp dữ liệu \texttt{dry\_beans.csv}, cấu hình thư viện và khung mã nguồn \texttt{main.py}. \\
  & \texttt{T2} & Xây dựng hàm \texttt{load\_data}: đọc CSV, kiểm tra tồn tại file/đủ 17 cột, báo lỗi tiếng Việt tường minh, in kích thước, kiểu dữ liệu và phân bố 7 lớp ban đầu. \\
@@ -115,11 +115,13 @@ Sprint 3: Mô hình hóa (Phân loại) & \texttt{T7} & Chia tập Train/Test 80
  & \texttt{T8} & Thực hiện 5-fold Stratified CV cho cả 6 tổ hợp trên tập Train, chọn mô hình tốt nhất theo \texttt{F1-macro CV}. \\
  & \texttt{T9} & Đánh giá tập kiểm tra (20\%), vẽ Biểu đồ 06 (Confusion Matrix), Biểu đồ 07 (So sánh 6 mô hình), Biểu đồ 08 (\texttt{feature\_importances\_}) và chỉ ra cặp lớp hay nhầm lẫn. \\
 \cmidrule(l){1-3}
-Sprint 4: Nghiệm thu & \texttt{T16} & Đối chiếu toàn bộ tiêu chí nghiệm thu theo \texttt{PRD.md} và tổng hợp số liệu chuẩn bị cho báo cáo học thuật 7 phần. \\
+Sprint 4: Nghiệm thu & \texttt{T16} & Đối chiếu toàn bộ tiêu chí nghiệm thu, tổng hợp số liệu và viết báo cáo. \\
 \midrule
-\multicolumn{3}{@{}l@{}}{\textbf{2. Bùi Anh Đức (MSSV: 3124720016) -- Phụ trách 6/16 tasks (37,5\%)}} \\
+\multicolumn{3}{@{}l@{}}{\textbf{2. Bùi Anh Đức (MSSV: 3124720016) -- Phụ trách 8/16 tasks (50\%)}} \\
 \midrule
-Sprint 3: Kết luận RQ1 \& Phân cụm & \texttt{T10} & Tổng hợp bằng chứng định lượng và viết kết luận dứt khoát trả lời câu hỏi nghiên cứu RQ1. \\
+Sprint 3: Kết luận RQ1 \& Phân cụm & \texttt{T8} & Thực hiện 5-fold Stratified CV cho cả 6 tổ hợp trên tập Train, chọn mô hình tốt nhất theo \texttt{F1-macro CV}. \\
+ & \texttt{T9} & Đánh giá tập kiểm tra (20\%), vẽ Biểu đồ 06 (Confusion Matrix), Biểu đồ 07 (So sánh 6 mô hình), Biểu đồ 08 (\texttt{feature\_importances\_}) và chỉ ra cặp lớp hay nhầm lẫn. \\
+ & \texttt{T10} & Tổng hợp bằng chứng định lượng và viết kết luận dứt khoát trả lời câu hỏi nghiên cứu RQ1. \\
  & \texttt{T11} & Áp dụng \texttt{StandardScaler} (bỏ cột \texttt{Class}), chạy K-Means với $K = 2..10$, vẽ Biểu đồ 09 (Elbow \& Silhouette), lựa chọn $K$ tối ưu kèm lập luận. \\
  & \texttt{T12} & Huấn luyện K-Means tại $K$ tối ưu và mốc đối chiếu $K = 7$, tính Crosstab và ARI, vẽ các biểu đồ PCA 2D và Heatmap Crosstab (Biểu đồ 10, 11, 12). \\
  & \texttt{T13} & Phân tích độ tinh khiết từng cụm và viết kết luận dứt khoát trả lời RQ2 về $K$ tối ưu cùng mức độ khớp với 7 giống đậu thật. \\
